@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>运行示例 · 输入、类型转换与算术 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="example">
+    <div class="section-meta"><span>Python 编程</span></div>
+    <h1>输入、类型转换与算术</h1>
+    <p class="goal">读取计划和实际用时，用带正负号意义的差值描述结果。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>练习与应用 · 运行示例</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/py-02/guide0.html">这次比计划多了几分钟？<small></small></a></div><div><strong>练习与应用</strong><a class="active" aria-current="step" href="lesson/py/py-02/example.html">运行示例<small></small></a><a class=""  href="lesson/py/py-02/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/py-02/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/py-02/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/py-02/transfer.html">迁移练习<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>运行示例</h2><span id="step-state"></span></header>
+      <p>input() 每次读一行文本。int() 可以把表示整数的文本变成整数。用实际减计划，负数表示还差多少分钟，正数表示多学了多久。题目中的输入均为合法整数。</p><p>input() 每调用一次就读一行，哪怕输入是 20，它读到的也是文本。先用 int 把分钟数变成整数，再写下差值的方向。实际减计划为负，表示用时较少。</p>
+    <section class="lab">
+      <h3>动手试试</h3>
+      <p>先预测输出，再运行示例。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:py-02:example" maxlength="15000" spellcheck="false">plan = int(input())
+actual = int(input())
+print(actual - plan)</textarea></label>
+      <details class="stdin" open><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:py-02:example-input" maxlength="15000" spellcheck="false">25
+22</textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>25
+22
+
+期望输出
+-3</pre></details>
+      
+      
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:py-02:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/py-02/guide0.html">上一步</a><a class="action" href="lesson/py/py-02/modify.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/py-03.html">下一节 · 条件判断</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"example","next":{"id":"py-03","title":"条件判断"},"nodeRef":"py-02"}</script><script defer src="data/py-02.js"></script><script src="study-live.js" defer></script></body></html>

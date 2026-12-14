@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>排好序还能看见原顺序吗？ · 列表简介 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="guide3">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 3 章　教材第 28 页</span></div>
+    <h1>列表简介</h1>
+    <p class="goal">能索引、修改、添加和排序一组站名。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>逐行跟练 · 排好序还能看见原顺序吗？</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-03/guide0.html">给每个位置贴号码<small></small></a><a class=""  href="lesson/py/pbook-03/guide1.html">换掉一项，再添一项<small></small></a><a class=""  href="lesson/py/pbook-03/guide2.html">取出来后队伍怎么变？<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-03/guide3.html">排好序还能看见原顺序吗？<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-03/short-1.html">第一个位置不是 1<small></small></a><a class=""  href="lesson/py/pbook-03/short-2.html">区分按照值删和按照位置删<small></small></a><a class=""  href="lesson/py/pbook-03/short-3.html">保留还是改变原列表<small></small></a><a class=""  href="lesson/py/pbook-03/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-03/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-03/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-03/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-03/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-03/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-03/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>排好序还能看见原顺序吗？</h2><span id="step-state"></span></header>
+      
+    <section class="demonstration">
+      <h3>先猜一猜，屏幕上会出现什么？</h3>
+      <pre>scores = [8, 3, 5]
+ranked = sorted(scores)
+print(ranked[0])
+print(scores[0])</pre>
+      
+      <label>我的预测<textarea class="short-answer" data-key="study:pbook-03:guide3-guess" maxlength="15000" spellcheck="false"></textarea></label>
+      <button id="demo">运行示例，跟踪变化</button>
+      <div id="demo-result" aria-live="polite"></div>
+      <details><summary>一行一行读</summary><ol><li>这是一组按记录时间排列的分数，最早记录的是 8。</li><li>sorted 会给你一份从小到大排好的新列表 [3, 5, 8]，原来的 scores 还按时间排列。</li><li>排好后第一个位置是最小值 3。</li><li>回到原记录，第一个位置仍是 8。两个列表各有自己的顺序。</li></ol></details>
+    </section>
+    <section class="lab">
+      <h3>轮到你改写</h3>
+      <p>先从排好的列表取最高分，再从原列表取最后一次记录的分数。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:pbook-03:guide3" maxlength="15000" spellcheck="false">scores = [8, 3, 5]
+ranked = sorted(scores)
+print(ranked[0])
+print(scores[0])</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:pbook-03:guide3-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+8
+5</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>要找最高分就看从小到大排序后的末尾，要找最近一次就看原记录的末尾。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>scores = [8, 3, 5]
+ranked = sorted(scores)
+print(ranked[-1])
+print(scores[-1])</pre><p>要找最高分就看从小到大排序后的末尾，要找最近一次就看原记录的末尾。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-03:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-03/guide2.html">上一步</a><a class="action" href="lesson/py/pbook-03/short-1.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-04.html">下一节 · 操作列表</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"guide3","next":{"id":"pbook-04","title":"操作列表"},"nodeRef":"pbook-03"}</script><script defer src="data/pbook-03.js"></script><script src="study-live.js" defer></script></body></html>

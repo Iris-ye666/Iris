@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>用同一个函数检查三种情况 · 函数与测试 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="guide0">
+    <div class="section-meta"><span>Python 编程</span></div>
+    <h1>函数与测试</h1>
+    <p class="goal">把累计封装为可重复调用的函数，并检查空列表和边界值。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>逐行跟练 · 用同一个函数检查三种情况</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class="active" aria-current="step" href="lesson/py/py-06/guide0.html">用同一个函数检查三种情况<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/py-06/example.html">运行示例<small></small></a><a class=""  href="lesson/py/py-06/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/py-06/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/py-06/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/py-06/transfer.html">迁移练习<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>用同一个函数检查三种情况</h2><span id="step-state"></span></header>
+      
+    <section class="demonstration">
+      <h3>先猜一猜，屏幕上会出现什么？</h3>
+      <pre>def count_met(records, goal):
+    count = 0
+    for value in records:
+        if value &gt;= goal:
+            count += 1
+    return count
+assert count_met([], 10) == 0
+print(count_met([9, 10, 11], 10))</pre>
+      
+      <label>我的预测<textarea class="short-answer" data-key="study:py-06:guide0-guess" maxlength="15000" spellcheck="false"></textarea></label>
+      <button id="demo">运行示例，跟踪变化</button>
+      <div id="demo-result" aria-live="polite"></div>
+      <details><summary>一行一行读</summary><ol><li>函数接收一列分钟数和一个目标，回答有几次学习达到了目标。</li><li>把计数器放在函数里面，每次调用都会重新从 0 开始。</li><li>逐个拿出本次调用传进来的分钟数。空列表会直接跳过这个循环。</li><li>达到目标包括刚好相等，所以比较里有等号。</li><li>每达到一次就增加一次计数。</li><li>这一行和 for 对齐。所有记录都数完后，才把结果交还给调用处。</li><li>先检查没有记录时能否返回 0。这个检查通过会继续执行。</li><li>一次未达标，一次刚好，一次超过，共有 2 次算达标。</li></ol></details>
+    </section>
+    <section class="lab">
+      <h3>轮到你改写</h3>
+      <p>把规则改为严格超过目标才计数。增加一条断言检查只含 10 的列表，目标也是 10 时应得 0。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:py-06:guide0" maxlength="15000" spellcheck="false">def count_met(records, goal):
+    count = 0
+    for value in records:
+        if value &gt;= goal:
+            count += 1
+    return count
+assert count_met([], 10) == 0
+print(count_met([9, 10, 11], 10))</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:py-06:guide0-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+1</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>关注有无等号。新的 assert 和最下面的 print 都在函数外面，顶格写。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>def count_met(records, goal):
+    count = 0
+    for value in records:
+        if value &gt; goal:
+            count += 1
+    return count
+assert count_met([], 10) == 0
+assert count_met([10], 10) == 0
+print(count_met([9, 10, 11], 10))</pre><p>关注有无等号。新的 assert 和最下面的 print 都在函数外面，顶格写。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:py-06:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="courses/py.html">返回目录</a><a class="action" href="lesson/py/py-06/example.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/py-07.html">下一节 · 综合小程序 · 学习报告</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"guide0","next":{"id":"py-07","title":"综合小程序 · 学习报告"},"nodeRef":"py-06"}</script><script defer src="data/py-06.js"></script><script src="study-live.js" defer></script></body></html>

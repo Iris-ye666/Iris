@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两个计数本，各自记各自的 · 类 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="guide0">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 9 章　教材第 140 页</span></div>
+    <h1>类</h1>
+    <p class="goal">能将状态与更新它的方法放进独立实例。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>逐行跟练 · 两个计数本，各自记各自的</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class="active" aria-current="step" href="lesson/py/pbook-09/guide0.html">两个计数本，各自记各自的<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-09/short-1.html">先有图纸，再造对象<small></small></a><a class=""  href="lesson/py/pbook-09/short-2.html">每个对象有自己的值<small></small></a><a class=""  href="lesson/py/pbook-09/short-3.html">检查是什么、拥有什么<small></small></a><a class=""  href="lesson/py/pbook-09/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-09/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-09/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-09/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-09/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-09/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-09/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>两个计数本，各自记各自的</h2><span id="step-state"></span></header>
+      
+    <section class="demonstration">
+      <h3>先猜一猜，屏幕上会出现什么？</h3>
+      <pre>class Counter:
+    def __init__(self, start):
+        self.value = start
+    def add(self, amount):
+        self.value += amount
+a = Counter(2)
+b = Counter(5)
+a.add(3)
+print(a.value, b.value)</pre>
+      
+      <label>我的预测<textarea class="short-answer" data-key="study:pbook-09:guide0-guess" maxlength="15000" spellcheck="false"></textarea></label>
+      <button id="demo">运行示例，跟踪变化</button>
+      <div id="demo-result" aria-live="polite"></div>
+      <details><summary>一行一行读</summary><ol><li>class 规定一类东西应该怎样工作。这里把计数本这一类叫作 Counter。</li><li>创建一本新计数本时，这段初始化操作会收到起始值 start。self 指这次具体创建的那一本。</li><li>在这一本上记下起始数，记录的名字是 value。</li><li>再规定一个动作 add。哪一本调用它，self 就指向哪一本。amount 是这次增加的数量。</li><li>用当前这一本的旧数加上 amount，写回同一本。</li><li>新建第一本，起始数是 2。</li><li>再建第二本，起始数是 5。它有自己单独的记录。</li><li>只让 a 加上 3。现在 a 的数从 2 变成 5，b 的数仍为 5。</li><li>依次读两本上记下的数。虽然现在相等，但它们可以分别改变。</li></ol></details>
+    </section>
+    <section class="lab">
+      <h3>轮到你改写</h3>
+      <p>保留两本的起始数字，只给 b 增加 4。依次打印 a 和 b 的新值。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:pbook-09:guide0" maxlength="15000" spellcheck="false">class Counter:
+    def __init__(self, start):
+        self.value = start
+    def add(self, amount):
+        self.value += amount
+a = Counter(2)
+b = Counter(5)
+a.add(3)
+print(a.value, b.value)</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:pbook-09:guide0-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+2 9</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>点号前面的名字决定要修改哪一本。只需要替换第 8 行的调用。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>class Counter:
+    def __init__(self, start):
+        self.value = start
+    def add(self, amount):
+        self.value += amount
+a = Counter(2)
+b = Counter(5)
+b.add(4)
+print(a.value, b.value)</pre><p>点号前面的名字决定要修改哪一本。只需要替换第 8 行的调用。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-09:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="courses/py.html">返回目录</a><a class="action" href="lesson/py/pbook-09/short-1.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-10.html">下一节 · 文件和异常</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"guide0","next":{"id":"pbook-10","title":"文件和异常"},"nodeRef":"pbook-09"}</script><script defer src="data/pbook-09.js"></script><script src="study-live.js" defer></script></body></html>

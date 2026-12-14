@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>自己改写 · 函数与测试 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="modify">
+    <div class="section-meta"><span>Python 编程</span></div>
+    <h1>函数与测试</h1>
+    <p class="goal">把累计封装为可重复调用的函数，并检查空列表和边界值。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>练习与应用 · 自己改写</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/py-06/guide0.html">用同一个函数检查三种情况<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/py-06/example.html">运行示例<small></small></a><a class="active" aria-current="step" href="lesson/py/py-06/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/py-06/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/py-06/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/py-06/transfer.html">迁移练习<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>自己改写</h2><span id="step-state"></span></header>
+      
+    <section class="lab">
+      <h3>动手试试</h3>
+      <p>给函数加入门槛参数，只累计大于或等于门槛的时长。用门槛 10 测试 [9, 10, 11]。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:py-06:modify" maxlength="15000" spellcheck="false">def total_minutes(records):
+    total = 0
+    for m in records:
+        total += m
+    return total
+
+print(total_minutes([9, 10, 11]))</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:py-06:modify-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+21</pre></details>
+      
+      <details data-help><summary>看参考代码与讲解</summary><pre>def total_minutes(records, limit):
+    total = 0
+    for m in records:
+        if m &gt;= limit:
+            total += m
+    return total
+
+print(total_minutes([9, 10, 11], 10))</pre><p>等于门槛的 10 必须计入，这个值能区分 &gt; 和 &gt;=。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:py-06:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/py-06/example.html">上一步</a><a class="action" href="lesson/py/py-06/debug.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/py-07.html">下一节 · 综合小程序 · 学习报告</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"modify","next":{"id":"py-07","title":"综合小程序 · 学习报告"},"nodeRef":"py-06"}</script><script defer src="data/py-06.js"></script><script src="study-live.js" defer></script></body></html>

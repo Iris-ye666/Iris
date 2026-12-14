@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同时按左右键会怎样 · 武装飞船 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-2">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 12 章　教材第 203 页</span></div>
+    <h1>武装飞船</h1>
+    <p class="goal">能将键盘操作、位移更新和画面刷新拆成三个阶段。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 同时按左右键会怎样</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-12/guide0.html">小船移到岸边就停下<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-12/short-1.html">先算船的位置，再画船<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-12/short-2.html">同时按左右键会怎样<small></small></a><a class=""  href="lesson/py/pbook-12/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-12/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-12/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-12/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-12/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-12/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-12/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>同时按左右键会怎样</h2><span id="step-state"></span></header>
+      <small class="note">持续移动</small><h2>同时按左右键会怎样</h2><h3>先看例子</h3><pre>dx = int(right_pressed) - int(left_pressed)
+x += dx * speed</pre><p>布尔值转成整数后，True 是 1，False 是 0。只按右键加速向右，只按左键减速向左，两键都按时在这个规则里抵消。</p><h3>轮到你</h3><p>速度 4，初始 x=100：连续三帧只按左，接着一帧同时按左右，结果是多少？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-12:short-2-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>前三帧各减 4，第四帧加 0，最终 88。</p></details><details data-help><summary>回看原章知识点</summary><p>按下右键时设置 moving_right，抬起时清除。把位置保存在数值变量里，每帧加速度乘时间，把结果同步给矩形。长按的连续移动由状态决定。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-12:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-12/short-1.html">上一步</a><a class="action" href="lesson/py/pbook-12/tutorial.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-13.html">下一节 · 外星人</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-2","next":{"id":"pbook-13","title":"外星人"},"nodeRef":"pbook-12"}</script><script defer src="data/pbook-12.js"></script><script src="study-live.js" defer></script></body></html>

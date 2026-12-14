@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>理解测试失败的证据 · 测试代码 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-2">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 11 章　教材第 187 页</span></div>
+    <h1>测试代码</h1>
+    <p class="goal">能设计正常、边界和重复操作测试。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 理解测试失败的证据</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-11/guide0.html">用一个反例找出漏洞<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-11/short-1.html">测试要有输入和预期<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-11/short-2.html">理解测试失败的证据<small></small></a><a class=""  href="lesson/py/pbook-11/short-3.html">每次测试从可知状态开始<small></small></a><a class=""  href="lesson/py/pbook-11/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-11/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-11/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-11/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-11/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-11/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-11/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>理解测试失败的证据</h2><span id="step-state"></span></header>
+      <small class="note">本机测试文件</small><h2>理解测试失败的证据</h2><h3>先看例子</h3><pre>def test_zero():
+    assert triple(0) == 0</pre><p>测试函数名以 test_ 开头。用 pytest 跑本地测试时，测试文件还需要定义或导入 triple。失败输出给出期待值与实际值。</p><h3>轮到你</h3><p>若 triple 写成 x+3，这个测试的期望与实际各是什么？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-11:short-2-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>期望 0，实际 3。</p></details><details data-help><summary>回看原章知识点</summary><p>把函数放在普通模块中，把 test_ 开头的测试函数放进 test_ 开头的文件。在安装 pytest 的本机环境运行 python -m pytest。本站用原生 assert 检验同一组条件。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-11:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-11/short-1.html">上一步</a><a class="action" href="lesson/py/pbook-11/short-3.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-12.html">下一节 · 武装飞船</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-2","next":{"id":"pbook-12","title":"武装飞船"},"nodeRef":"pbook-11"}</script><script defer src="data/pbook-11.js"></script><script src="study-live.js" defer></script></body></html>

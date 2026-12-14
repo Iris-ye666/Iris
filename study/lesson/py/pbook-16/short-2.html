@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>缺测不能随手填零 · 下载数据 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-2">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 16 章　教材第 301 页</span></div>
+    <h1>下载数据</h1>
+    <p class="goal">能按列名读 CSV、保留日期配对并提取 GeoJSON 坐标。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 缺测不能随手填零</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-16/guide0.html">空白和零度差在哪里？<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-16/short-1.html">按列名读取，不猜列号<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-16/short-2.html">缺测不能随手填零<small></small></a><a class=""  href="lesson/py/pbook-16/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-16/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-16/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-16/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-16/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-16/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-16/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>缺测不能随手填零</h2><span id="step-state"></span></header>
+      <small class="note">缺失与配对</small><h2>缺测不能随手填零</h2><h3>先看例子</h3><pre>raw = [&quot;21&quot;, &quot;&quot;, &quot;23&quot;]
+valid = [float(x) for x in raw if x.strip()]
+print(sum(valid) / len(valid))</pre><p>缺测的空字符串不是零。先过滤，再计算有效样本平均值；实际程序还要处理没有有效样本的情况。</p><h3>轮到你</h3><p>这个例子的平均值多少？把空值写成零会得到多少？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-16:short-2-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>实际为 (21+23)÷2=22；当成零会得到约 14.67，误把没有观测当成低值。</p></details><details data-help><summary>回看原章知识点</summary><p>一行缺温度时，将日期与温度作为一对共同跳过，否则两组序列会错位。绘图前检查数据条数并记录跳过的行数。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-16:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-16/short-1.html">上一步</a><a class="action" href="lesson/py/pbook-16/tutorial.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-17.html">下一节 · 使用 API</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-2","next":{"id":"pbook-17","title":"使用 API"},"nodeRef":"pbook-16"}</script><script defer src="data/pbook-16.js"></script><script src="study-live.js" defer></script></body></html>

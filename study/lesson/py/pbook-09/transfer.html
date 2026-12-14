@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>迁移练习 · 类 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="transfer">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 9 章　教材第 140 页</span></div>
+    <h1>类</h1>
+    <p class="goal">能将状态与更新它的方法放进独立实例。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>练习与应用 · 迁移练习</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-09/guide0.html">两个计数本，各自记各自的<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-09/short-1.html">先有图纸，再造对象<small></small></a><a class=""  href="lesson/py/pbook-09/short-2.html">每个对象有自己的值<small></small></a><a class=""  href="lesson/py/pbook-09/short-3.html">检查是什么、拥有什么<small></small></a><a class=""  href="lesson/py/pbook-09/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-09/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-09/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-09/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-09/independent.html">独立写题<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-09/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-09/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>迁移练习</h2><span id="step-state"></span></header>
+      
+    <section class="lab">
+      <h3>动手试试</h3>
+      <p>定义 Sensor，方法 unit() 返回 C；定义子类 DistanceSensor，覆盖此方法返回 m。分别打印两个实例的单位。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:pbook-09:transfer" maxlength="15000" spellcheck="false"></textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:pbook-09:transfer-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+C
+m</pre></details>
+      
+      <details data-help><summary>看参考代码与讲解</summary><pre>class Sensor:
+    def unit(self):
+        return &quot;C&quot;
+class DistanceSensor(Sensor):
+    def unit(self):
+        return &quot;m&quot;
+print(Sensor().unit())
+print(DistanceSensor().unit())</pre><p>调用相同方法名，实例所属类决定实际实现。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-09:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-09/independent.html">上一步</a><a class="action" href="lesson/py/pbook-09/bookwork.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-10.html">下一节 · 文件和异常</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"transfer","next":{"id":"pbook-10","title":"文件和异常"},"nodeRef":"pbook-09"}</script><script defer src="data/pbook-09.js"></script><script src="study-live.js" defer></script></body></html>

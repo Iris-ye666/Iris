@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>先有图纸，再造对象 · 类 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-1">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 9 章　教材第 140 页</span></div>
+    <h1>类</h1>
+    <p class="goal">能将状态与更新它的方法放进独立实例。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 先有图纸，再造对象</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-09/guide0.html">两个计数本，各自记各自的<small></small></a></div><div><strong>教材精要</strong><a class="active" aria-current="step" href="lesson/py/pbook-09/short-1.html">先有图纸，再造对象<small></small></a><a class=""  href="lesson/py/pbook-09/short-2.html">每个对象有自己的值<small></small></a><a class=""  href="lesson/py/pbook-09/short-3.html">检查是什么、拥有什么<small></small></a><a class=""  href="lesson/py/pbook-09/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-09/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-09/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-09/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-09/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-09/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-09/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>先有图纸，再造对象</h2><span id="step-state"></span></header>
+      <small class="note">从类到对象</small><h2>先有图纸，再造对象</h2><h3>先看例子</h3><pre>class Note:
+    def __init__(self, text):
+        self.text = text
+n = Note(&#39;Hi&#39;)</pre><p>类说清对象具有什么状态，Note(&#39;Hi&#39;) 会创建实例，再用 __init__ 初始化。self 是正在初始化的那个实例，不由调用者额外传入。</p><h3>轮到你</h3><p>n.text 是什么？Note 本身是否就是 n？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-09:short-1-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>n.text 是 &#39;Hi&#39;；Note 是类，n 是实例。</p></details><details data-help><summary>回看原章知识点</summary><p>类描述一类对象的属性和行为。调用类创建实例时会运行 __init__，把起始数据保存到 self 的属性上。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-09:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-09/guide0.html">上一步</a><a class="action" href="lesson/py/pbook-09/short-2.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-10.html">下一节 · 文件和异常</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-1","next":{"id":"pbook-10","title":"文件和异常"},"nodeRef":"pbook-09"}</script><script defer src="data/pbook-09.js"></script><script src="study-live.js" defer></script></body></html>

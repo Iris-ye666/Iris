@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>先看数据结构，再排序 · 使用 API · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-2">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 17 章　教材第 326 页</span></div>
+    <h1>使用 API</h1>
+    <p class="goal">能从结构化响应筛选项目，并检查空数据与请求状态。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 先看数据结构，再排序</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-17/guide0.html">读懂别人交给你的数据<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-17/short-1.html">先确认请求是否成功<small></small></a><a class="active" aria-current="step" href="lesson/py/pbook-17/short-2.html">先看数据结构，再排序<small></small></a><a class=""  href="lesson/py/pbook-17/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-17/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-17/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-17/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-17/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-17/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-17/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>先看数据结构，再排序</h2><span id="step-state"></span></header>
+      <small class="note">从字段到指标</small><h2>先看数据结构，再排序</h2><h3>先看例子</h3><pre>items = [{&quot;name&quot;: &quot;A&quot;, &quot;stars&quot;: 7}, {&quot;name&quot;: &quot;B&quot;, &quot;stars&quot;: 12}]
+print(max(items, key=lambda row: row[&quot;stars&quot;])[&quot;name&quot;])</pre><p>items 是列表，每条记录是字典。key 指定比较 stars 这列，max 返回整条记录，最后取 name。</p><h3>轮到你</h3><p>把 A 的 stars 改为 15，输出什么？如果列表为空，应该先做什么？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-17:short-2-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>输出 A。空列表先判断并说明没有记录，不能直接求 max。</p></details><details data-help><summary>回看原章知识点</summary><p>先看一个项目有哪些字段，再决定用于排序、显示和链接的字段。用已知的小响应检验筛选条件，然后再换成真实数据。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-17:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-17/short-1.html">上一步</a><a class="action" href="lesson/py/pbook-17/tutorial.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-18.html">下一节 · Django 入门</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-2","next":{"id":"pbook-18","title":"Django 入门"},"nodeRef":"pbook-17"}</script><script defer src="data/pbook-17.js"></script><script src="study-live.js" defer></script></body></html>

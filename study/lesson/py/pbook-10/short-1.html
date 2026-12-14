@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>把路径当成地址 · 文件和异常 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-1">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 10 章　教材第 164 页</span></div>
+    <h1>文件和异常</h1>
+    <p class="goal">能读写文本、解析 JSON，并处理预期的坏数据。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 把路径当成地址</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-10/guide0.html">把文字当成一份小文件<small></small></a></div><div><strong>教材精要</strong><a class="active" aria-current="step" href="lesson/py/pbook-10/short-1.html">把路径当成地址<small></small></a><a class=""  href="lesson/py/pbook-10/short-2.html">只处理已经预料到的错误<small></small></a><a class=""  href="lesson/py/pbook-10/short-3.html">存的是文本还是数据<small></small></a><a class=""  href="lesson/py/pbook-10/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-10/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-10/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-10/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-10/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-10/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-10/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>把路径当成地址</h2><span id="step-state"></span></header>
+      <small class="note">路径与文本</small><h2>把路径当成地址</h2><h3>先看例子</h3><pre>from pathlib import Path
+text = Path(&#39;note.txt&#39;).read_text(encoding=&#39;utf-8&#39;)</pre><p>Path 表示要读的地址，read_text 打开并解码。相对路径从当前工作目录解释，不保证总是脚本所在目录。</p><h3>轮到你</h3><p>文件存在却报 FileNotFoundError，先检查什么？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-10:short-1-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>检查当前工作目录、文件名和相对路径。</p></details><details data-help><summary>回看原章知识点</summary><p>用 pathlib.Path 构造路径，read_text(encoding=&quot;utf-8&quot;) 取得整段文本。用 splitlines 拆行，能正确处理末尾换行。本机相对路径从运行程序时的目录解析。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-10:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-10/guide0.html">上一步</a><a class="action" href="lesson/py/pbook-10/short-2.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-11.html">下一节 · 测试代码</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-1","next":{"id":"pbook-11","title":"测试代码"},"nodeRef":"pbook-10"}</script><script defer src="data/pbook-10.js"></script><script src="study-live.js" defer></script></body></html>

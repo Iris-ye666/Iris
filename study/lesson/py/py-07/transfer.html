@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>迁移练习 · 综合小程序 · 学习报告 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="transfer">
+    <div class="section-meta"><span>Python 编程</span></div>
+    <h1>综合小程序 · 学习报告</h1>
+    <p class="goal">读取多条记录，按科目汇总，再用边界输入定位错误。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>练习与应用 · 迁移练习</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/py-07/guide0.html">拼出一份能复查的学习报告<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/py-07/example.html">运行示例<small></small></a><a class=""  href="lesson/py/py-07/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/py-07/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/py-07/independent.html">独立写题<small></small></a><a class="active" aria-current="step" href="lesson/py/py-07/transfer.html">迁移练习<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>迁移练习</h2><span id="step-state"></span></header>
+      
+    <section class="lab">
+      <h3>动手试试</h3>
+      <p>给四科学习报告加一项摘要。先读 n，再读 n 对科目与非负分钟（各占一行）。定义函数按科目累计。输出总分钟数，再输出累计最高的科目。并列按英语、数学、Python、金融的顺序取第一个；总分钟为 0 时第二行输出 暂无。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:py-07:transfer" maxlength="15000" spellcheck="false"></textarea></label>
+      <details class="stdin" open><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:py-07:transfer-input" maxlength="15000" spellcheck="false">0</textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">验证 4 组数据</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>0
+
+期望输出
+0
+暂无</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>先累计全部记录，再按规定的顺序比较。写一组并列数据检验你选择 &gt; 还是 &gt;=。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>def collect(n):
+    totals = {&quot;英语&quot;: 0, &quot;数学&quot;: 0, &quot;Python&quot;: 0, &quot;金融&quot;: 0}
+    for i in range(n):
+        subject = input()
+        totals[subject] += int(input())
+    return totals
+
+totals = collect(int(input()))
+best = &quot;英语&quot;
+total = 0
+for name in [&quot;英语&quot;, &quot;数学&quot;, &quot;Python&quot;, &quot;金融&quot;]:
+    total += totals[name]
+    if totals[name] &gt; totals[best]:
+        best = name
+print(total)
+if total == 0:
+    print(&quot;暂无&quot;)
+else:
+    print(best)</pre><p>并列时保留先出现的科目，因此只有严格大于才替换 best。总量为零要单独处理。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:py-07:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/py-07/independent.html">上一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"transfer","next":null,"nodeRef":"py-07"}</script><script defer src="data/py-07.js"></script><script src="study-live.js" defer></script></body></html>

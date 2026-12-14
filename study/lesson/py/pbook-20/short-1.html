@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>让每页共用一个页眉 · 设置应用程序的样式并部署 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="short-1">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 20 章　教材第 397 页</span></div>
+    <h1>设置应用程序的样式并部署</h1>
+    <p class="goal">能用共享模板统一样式，并用可重复的清单核对发布配置。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>教材精要 · 让每页共用一个页眉</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class=""  href="lesson/py/pbook-20/guide0.html">找出清单里还缺哪一步<small></small></a></div><div><strong>教材精要</strong><a class="active" aria-current="step" href="lesson/py/pbook-20/short-1.html">让每页共用一个页眉<small></small></a><a class=""  href="lesson/py/pbook-20/short-2.html">上线前分开调试模式与配置<small></small></a><a class=""  href="lesson/py/pbook-20/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-20/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-20/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-20/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-20/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-20/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-20/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>让每页共用一个页眉</h2><span id="step-state"></span></header>
+      <small class="note">共享模板</small><h2>让每页共用一个页眉</h2><h3>先看例子</h3><pre>{% extends &quot;base.html&quot; %}
+{% block content %}
+  &lt;h1&gt;我的笔记&lt;/h1&gt;
+{% endblock %}</pre><p>base.html 保存公共导航和页面框架；子模板只在名为 content 的区域放自己的内容。公共导航变更只改一处。</p><h3>轮到你</h3><p>三个页面都要加「首页」链接，改 base 还是逐页添加？</p><label>我的答案或推理<textarea class="answer-space" data-key="study:pbook-20:short-1-draft" maxlength="15000" spellcheck="false"></textarea></label><details data-help><summary>核对参考答案</summary><p>改 base，三个继承它的页面都会更新。</p></details><details data-help><summary>回看原章知识点</summary><p>本机在 base.html 设置统一导航与正文区块，其他页面继承它。先在列表和详情页同时检查导航，再检查窄屏下的表单、按钮与错误提示。</p></details>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-20:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="lesson/py/pbook-20/guide0.html">上一步</a><a class="action" href="lesson/py/pbook-20/short-2.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/py-01.html">下一节 · 值、变量与类型</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"short-1","next":{"id":"py-01","title":"值、变量与类型"},"nodeRef":"pbook-20"}</script><script defer src="data/pbook-20.js"></script><script src="study-live.js" defer></script></body></html>

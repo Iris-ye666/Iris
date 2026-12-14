@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>先列出来，再数一数 · 生成数据 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="guide0">
+    <div class="section-meta"><span>Python编程：从入门到实践（第3版） · 第 15 章　教材第 274 页</span></div>
+    <h1>生成数据</h1>
+    <p class="goal">能把生成、统计和作图分成可复查的步骤。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>逐行跟练 · 先列出来，再数一数</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class="active" aria-current="step" href="lesson/py/pbook-15/guide0.html">先列出来，再数一数<small></small></a></div><div><strong>教材精要</strong><a class=""  href="lesson/py/pbook-15/short-1.html">用种子重做同一次实验<small></small></a><a class=""  href="lesson/py/pbook-15/short-2.html">从频数算比例<small></small></a><a class=""  href="lesson/py/pbook-15/tutorial.html">本章教程<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/pbook-15/example.html">运行示例<small></small></a><a class=""  href="lesson/py/pbook-15/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/pbook-15/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/pbook-15/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/pbook-15/transfer.html">迁移练习<small></small></a></div><div><strong>原有教材与练习</strong><a class=""  href="lesson/py/pbook-15/bookwork.html">教材习题<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>先列出来，再数一数</h2><span id="step-state"></span></header>
+      
+    <section class="demonstration">
+      <h3>先猜一猜，屏幕上会出现什么？</h3>
+      <pre>count = 0
+for a in [1, 2, 3]:
+    for b in [1, 2, 3]:
+        if a + b == 4:
+            count += 1
+print(count)</pre>
+      
+      <label>我的预测<textarea class="short-answer" data-key="study:pbook-15:guide0-guess" maxlength="15000" spellcheck="false"></textarea></label>
+      <button id="demo">运行示例，跟踪变化</button>
+      <div id="demo-result" aria-live="polite"></div>
+      <details><summary>一行一行读</summary><ol><li>准备记录满足条件的组合数。</li><li>先选第一张卡片。a 依次为 1、2、3。</li><li>每选定一次 a，再把第二张卡片的三个取值都试一遍，共有 3 × 3 = 9 种有顺序的组合。</li><li>检查两张卡的数字和。1 和 3、2 和 2、3 和 1 都能得到 4。</li><li>只有符合要求的组合才让计数增加 1。</li><li>两层循环都结束后再读计数，共 3 种。</li></ol></details>
+    </section>
+    <section class="lab">
+      <h3>轮到你改写</h3>
+      <p>仍然把九种有序组合列一遍，改为只数两张卡的数字和等于 5 的组合。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:pbook-15:guide0" maxlength="15000" spellcheck="false">count = 0
+for a in [1, 2, 3]:
+    for b in [1, 2, 3]:
+        if a + b == 4:
+            count += 1
+print(count)</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:pbook-15:guide0-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+2</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>先写出哪几对数字会让和变成 5。注意调换两张卡的顺序也算一种组合。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>count = 0
+for a in [1, 2, 3]:
+    for b in [1, 2, 3]:
+        if a + b == 5:
+            count += 1
+print(count)</pre><p>先写出哪几对数字会让和变成 5。注意调换两张卡的顺序也算一种组合。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:pbook-15:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="courses/py.html">返回目录</a><a class="action" href="lesson/py/pbook-15/short-1.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/pbook-16.html">下一节 · 下载数据</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"guide0","next":{"id":"pbook-16","title":"下载数据"},"nodeRef":"pbook-15"}</script><script defer src="data/pbook-15.js"></script><script src="study-live.js" defer></script></body></html>

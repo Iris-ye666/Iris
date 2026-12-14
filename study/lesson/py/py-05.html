@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN"><head><base href="../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>分科目累计时间 · 字典与分类统计 · Iris 学习小镇</title><link href="reader.css" rel="stylesheet"></head><body class="reader"><header class="top"><a class="wordmark" href="index.html">✳︎ Iris 学习小镇</a><nav aria-label="切换课程"><a aria-current="page" href="python.html">Python</a><a href="math.html">高数</a><a href="finance.html">金融</a></nav></header><main id="view" class="paper"><nav class="back"><a href="courses/py.html">Python课程目录</a><a href="index.html">全部课程</a></nav><p class="offline-note">互动功能加载中。你可以先读题、展开讲解或打开下一步。</p><section class="study-body pathway" data-step="guide0">
+    <div class="section-meta"><span>Python 编程</span></div>
+    <h1>字典与分类统计</h1>
+    <p class="goal">为每个科目单独累计，并能查询没有出现过的科目。</p>
+    <details class="lesson-menu"><summary>本节目录　<span>逐行跟练 · 分科目累计时间</span></summary>
+      <nav class="path-steps"><div><strong>逐行跟练</strong><a class="active" aria-current="step" href="lesson/py/py-05/guide0.html">分科目累计时间<small></small></a></div><div><strong>练习与应用</strong><a class=""  href="lesson/py/py-05/example.html">运行示例<small></small></a><a class=""  href="lesson/py/py-05/modify.html">自己改写<small></small></a><a class=""  href="lesson/py/py-05/debug.html">动手排错<small></small></a><a class=""  href="lesson/py/py-05/independent.html">独立写题<small></small></a><a class=""  href="lesson/py/py-05/transfer.html">迁移练习<small></small></a></div></nav>
+    </details>
+    
+    <article class="task"><header class="task-title"><h2>分科目累计时间</h2><span id="step-state"></span></header>
+      
+    <section class="demonstration">
+      <h3>先猜一猜，屏幕上会出现什么？</h3>
+      <pre>logs = [(&quot;数学&quot;, 10), (&quot;英语&quot;, 5), (&quot;数学&quot;, 6)]
+totals = {}
+for subject, minutes in logs:
+    totals[subject] = totals.get(subject, 0) + minutes
+print(totals.get(&quot;数学&quot;, 0))</pre>
+      
+      <label>我的预测<textarea class="short-answer" data-key="study:py-05:guide0-guess" maxlength="15000" spellcheck="false"></textarea></label>
+      <button id="demo">运行示例，跟踪变化</button>
+      <div id="demo-result" aria-live="polite"></div>
+      <details><summary>一行一行读</summary><ol><li>每条记录都由科目名和分钟数组成。一共三条，其中数学出现了两次。</li><li>空字典可以让不同科目的时间各记在自己的名字下面。</li><li>每轮把一对数据拆给两个变量。例如第一轮 subject 是数学，minutes 是 10。</li><li>先查这个科目已有的时间。查不到从 0 开始，再加上刚读到的分钟。数学先得到 10，最后变成 16。</li><li>最后再按科目查结果。因为数学出现过，读到累计值 16。</li></ol></details>
+    </section>
+    <section class="lab">
+      <h3>轮到你改写</h3>
+      <p>改成按顺序查询英语和金融，各显示一行。没出现过的科目显示 0。</p>
+      
+      <div class="source-tools"><button id="indent">缩进 4 格</button><button id="reset-code">恢复起始代码</button></div>
+      <label>Python 代码<textarea class="source" data-key="study:py-05:guide0" maxlength="15000" spellcheck="false">logs = [(&quot;数学&quot;, 10), (&quot;英语&quot;, 5), (&quot;数学&quot;, 6)]
+totals = {}
+for subject, minutes in logs:
+    totals[subject] = totals.get(subject, 0) + minutes
+print(totals.get(&quot;数学&quot;, 0))</textarea></label>
+      <details class="stdin" ><summary>测试输入 · 每行一项</summary>
+        <label>运行时读取<textarea class="short-answer" data-key="study:py-05:guide0-input" maxlength="15000" spellcheck="false"></textarea></label>
+      </details>
+      <div class="lab-actions">
+        <button id="run">运行代码</button><button id="tests">核对本题</button>
+        <button id="stop-code" hidden>停止</button>
+      </div>
+      <div id="output" aria-live="polite"></div>
+      <details><summary>样例与预期输出</summary><pre>使用题目初值
+
+期望输出
+5
+0</pre></details>
+      <details data-help><summary>给我一点提示</summary><p>最后一行换成查询英语，再复制一行查询金融。保留 get 的第二个参数。</p></details>
+      <details data-help><summary>看参考代码与讲解</summary><pre>logs = [(&quot;数学&quot;, 10), (&quot;英语&quot;, 5), (&quot;数学&quot;, 6)]
+totals = {}
+for subject, minutes in logs:
+    totals[subject] = totals.get(subject, 0) + minutes
+print(totals.get(&quot;英语&quot;, 0))
+print(totals.get(&quot;金融&quot;, 0))</pre><p>最后一行换成查询英语，再复制一行查询金融。保留 get 的第二个参数。</p></details>
+    </section>
+    </article>
+    <div class="reflection"><div>
+      <button id="self-done">我能独立完成</button>
+      <button id="retry-later">还需再练</button>
+      <button id="redo" hidden>收起提示，独立重做</button></div><p id="assessment" role="status"></p></div>
+    <details class="memo"><summary>记下卡住的地方</summary><label>我从这一步开始不确定，因为……<textarea class="answer-space" data-key="study:py-05:memo" maxlength="15000" spellcheck="false"></textarea></label></details>
+    <div class="flow-footer"><a class="" href="courses/py.html">返回目录</a><a class="action" href="lesson/py/py-05/example.html">下一步</a></div>
+    <div class="finish-row"><button id="finish">标记本节已读</button><a class="text-link" href="lesson/py/py-06.html">下一节 · 函数与测试</a></div>
+  </section></main><p id="sync" role="status"></p><script id="course-data" type="application/json">{"s":"py","step":"guide0","next":{"id":"py-06","title":"函数与测试"},"nodeRef":"py-05"}</script><script defer src="data/py-05.js"></script><script src="study-live.js" defer></script></body></html>
